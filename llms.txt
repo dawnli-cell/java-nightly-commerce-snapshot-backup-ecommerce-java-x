@@ -1,0 +1,19 @@
+# java-nightly-commerce-snapshot-backup-ecommerce-java-x
+
+> Java service that consolidates commerce ledger events and writes a dated nightly snapshot to object storage.
+
+## What this repository proves
+
+User outcome: A compact ledger reducer and executable snapshot boundary for scheduled commerce backups.
+Use case: nightly-commerce-snapshot
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.object.put`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/snapshot/domain/CommerceLedgerTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
